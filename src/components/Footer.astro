@@ -51,7 +51,10 @@ const birds = [
   /* Full-width strip, centred and clipped on both sides when the screen is narrower than the art. */
   .scene-wrap {
     position: relative;
-    font-size: 12px;
+    /* The art is 280 columns and a JetBrains Mono column is 0.6em wide, so at 12px it
+       spans about 2016px. On wider screens, grow the font until the art fills the width
+       (100vw / 167 columns-of-0.6em, slightly over so no gap shows at the edges). */
+    font-size: max(12px, calc(100vw / 167));
     line-height: 1.25;
     display: flex;
     justify-content: center;
