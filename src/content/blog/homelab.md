@@ -8,38 +8,11 @@ draft: false
 
 I have a small homelab at home. It's where I try things I wouldn't try on my work laptop, and where a few services I use every day run locally.
 
-```text
- .-------.    .-------.
- |  ( )  |    |  ( )  |
- |   .   |    |   .   |
- |   o   |    |   o   |
- |   o   |    |   o   |
- | +---+ |    | +---+ |
- | | 1 | |    | | 1 | |
- | +---+ |    | +---+ |
- | +---+ |    | +---+ |
- | | 2 | |    | | 2 | |
- | +---+ |    | +---+ |
- |+-----+|    |+-----+|
- ||LNV  ||    ||LNV  ||
- |+-----+|    |+-----+|
- |o o o o|    |o o o o|
- |o o o T|    |o o o T|
- |o o o C|    |o o o C|
- |o o o  |    |o o o  |
- '---+---'    '---+---'
-     |            |
-     +------+-----+
-            |
-            v
- .---------------------.
- | [o][o][o][o]   LAN  |
- '---------------------'
-```
+![Two Lenovo ThinkCentre mini PCs stacked on top of each other](/images/homelab-mini-pcs.svg)
 
 ## The setup
 
-Two small PCs, plugged into the same switch, run Proxmox, which takes care of the virtual machines and LXC containers. On top of that, Portainer manages two Docker nodes, so I can deploy most things from the browser.
+The hardware is two Lenovo ThinkCentre mini PCs: an M75q with a Ryzen 5 3400GE and an M710q with an i5-7400T, both with 32 GB of RAM. They're plugged into the same switch and run Proxmox, which takes care of the virtual machines and LXC containers. On top of that, Portainer manages two Docker nodes, so I can deploy most things from the browser.
 
 Pi-hole handles DNS for the network and blocks ads. An Nginx reverse proxy gives each service its own domain name with HTTPS, so I type a name instead of an IP and a port.
 

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 214" role="img" aria-labelledby="t">
+  <title id="t">Two Lenovo ThinkCentre mini PCs stacked on top of each other</title>
+  <defs>
+    <pattern id="holes" width="11" height="11" patternUnits="userSpaceOnUse">
+      <rect width="11" height="11" fill="#2a2a2a"/>
+      <circle cx="5.5" cy="5.5" r="3" fill="#0e0e0e"/>
+    </pattern>
+  </defs>
+  <g font-family="Helvetica, Arial, sans-serif">
+  <rect x="20" y="10" width="600" height="90" rx="6" fill="#262626" stroke="#4a4a4a" stroke-width="2"/>
+  <rect x="331" y="12" width="287" height="86" fill="url(#holes)"/>
+  <line x1="330" y1="11" x2="330" y2="99" stroke="#141414" stroke-width="2"/>
+  <line x1="430" y1="11" x2="430" y2="99" stroke="#141414" stroke-width="2"/>
+  <line x1="525" y1="11" x2="525" y2="99" stroke="#141414" stroke-width="2"/>
+  <circle cx="62" cy="55" r="18" fill="#1c1c1c" stroke="#555" stroke-width="2"/>
+  <path d="M56 50 a8 8 0 1 0 12 0" fill="none" stroke="#4cd964" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="62" y1="44" x2="62" y2="53" stroke="#4cd964" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="96" cy="55" r="7" fill="#4cd964" opacity="0.25"/><circle cx="96" cy="55" r="3.5" fill="#4cd964"/>
+  <circle cx="122" cy="55" r="8" fill="#151515" stroke="#555" stroke-width="1.5"/><circle cx="122" cy="55" r="3" fill="#000"/>
+  <rect x="150" y="45" width="40" height="20" rx="2" fill="#2f7fd8" stroke="#0e3f78" stroke-width="2"/>
+  <rect x="156" y="51" width="28" height="6" fill="#1a5aa6"/>
+  <rect x="205" y="45" width="40" height="20" rx="2" fill="#2f7fd8" stroke="#0e3f78" stroke-width="2"/>
+  <rect x="211" y="51" width="28" height="6" fill="#1a5aa6"/>
+  <rect x="276" y="78" width="54" height="18" fill="#e2231a"/>
+  <text x="303" y="91" font-size="11.5" fill="#fff" text-anchor="middle">Lenovo</text>
+  <text x="606" y="43" font-size="19" font-weight="600" fill="#cfcfcf" text-anchor="end" letter-spacing="-0.3">ThinkCentre</text>
+  <rect x="20" y="114" width="600" height="90" rx="6" fill="#262626" stroke="#4a4a4a" stroke-width="2"/>
+  <rect x="331" y="116" width="287" height="86" fill="url(#holes)"/>
+  <line x1="330" y1="115" x2="330" y2="203" stroke="#141414" stroke-width="2"/>
+  <line x1="430" y1="115" x2="430" y2="203" stroke="#141414" stroke-width="2"/>
+  <line x1="525" y1="115" x2="525" y2="203" stroke="#141414" stroke-width="2"/>
+  <circle cx="62" cy="159" r="18" fill="#1c1c1c" stroke="#555" stroke-width="2"/>
+  <path d="M56 154 a8 8 0 1 0 12 0" fill="none" stroke="#4cd964" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="62" y1="148" x2="62" y2="157" stroke="#4cd964" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="96" cy="159" r="7" fill="#4cd964" opacity="0.25"/><circle cx="96" cy="159" r="3.5" fill="#4cd964"/>
+  <circle cx="122" cy="159" r="8" fill="#151515" stroke="#555" stroke-width="1.5"/><circle cx="122" cy="159" r="3" fill="#000"/>
+  <path d="M124 135 l-4 7 h4 l-3 6" fill="none" stroke="#888" stroke-width="1.3"/>
+  <rect x="150" y="149" width="40" height="20" rx="2" fill="#2f7fd8" stroke="#0e3f78" stroke-width="2"/>
+  <rect x="156" y="155" width="28" height="6" fill="#1a5aa6"/>
+  <rect x="205" y="149" width="40" height="20" rx="2" fill="#2f7fd8" stroke="#0e3f78" stroke-width="2"/>
+  <rect x="211" y="155" width="28" height="6" fill="#1a5aa6"/>
+  <rect x="276" y="118" width="54" height="18" fill="#e2231a"/>
+  <text x="303" y="131" font-size="11.5" fill="#fff" text-anchor="middle">Lenovo</text>
+  <text x="606" y="147" font-size="19" font-weight="600" fill="#cfcfcf" text-anchor="end" letter-spacing="-0.3">ThinkCentre</text>
+  </g>
+</svg>
