@@ -14,7 +14,7 @@ interface Props {
 }
 
 const { title, description, ogImage, noindex = false } = Astro.props;
-const siteName = 'marwen.dev';
+const siteName = 'marwen.me';
 const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const ogImageUrl = ogImage ? new URL(ogImage, Astro.site).href : undefined;
@@ -29,7 +29,7 @@ const ogImageUrl = ogImage ? new URL(ogImage, Astro.site).href : undefined;
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <link rel="icon" type="image/svg+xml" href={url('/favicon.svg')} />
     <meta name="theme-color" content="#161513" />
-    <link rel="alternate" type="application/rss+xml" title="marwen.dev" href={url('/rss.xml')} />
+    <link rel="alternate" type="application/rss+xml" title="marwen.me" href={url('/rss.xml')} />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={siteName} />

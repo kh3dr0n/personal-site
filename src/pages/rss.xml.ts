@@ -8,7 +8,7 @@ import { site } from '../data/site';
 export async function GET(context: APIContext) {
   const posts = sortByDateDesc((await getCollection('blog')).filter(isPublished));
   return rss({
-    title: `${site.name} | marwen.dev`,
+    title: `${site.name} | marwen.me`,
     description: site.pitch,
     site: new URL(import.meta.env.BASE_URL, context.site),
     items: posts.map((p) => ({

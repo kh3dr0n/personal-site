@@ -67,16 +67,14 @@ order: 1
 
 The download button on `/cv/` appears once `pdf` is set.
 
-## Deploying to GitHub Pages
+## Deploying
 
-1. In the repository go to Settings, Pages, Source: GitHub Actions.
-2. Nothing else is required: the workflow reads the base path and origin from `actions/configure-pages`. Optionally, under Settings, Secrets and variables, Actions, Variables, set overrides (for example for a custom domain):
-   - `BASE_PATH`: `/` or `/<repo>/`.
-   - `SITE_URL`: the public origin, for example `https://kh3dr0n.github.io`.
-3. Push to `main`. The workflow (`.github/workflows/deploy.yml`) runs tests, builds, runs the checks and deploys. Pull requests run the same steps without deploying.
-
-## Switching to Cloudflare Pages
+The site is served at https://marwen.me by Cloudflare Workers (static assets). Cloudflare builds every push from GitHub:
 
 - Build command: `npm run build`
-- Output directory: `dist`
-- Environment variables: `SITE_URL` (your Cloudflare domain), `BASE_PATH=/`
+- Deploy command: `npx wrangler deploy` (reads `wrangler.jsonc`, which serves `dist/`)
+- Build variables: `SITE_URL=https://marwen.me`, `NODE_VERSION=24`
+
+Pushes to other branches get preview deployments. The GitHub workflow (`.github/workflows/ci.yml`) runs the tests, the build and the dist checks on pushes to `main` and on pull requests. It does not deploy.
+
+`www.marwen.me` redirects to the bare domain with a Cloudflare Redirect Rule.

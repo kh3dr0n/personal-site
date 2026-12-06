@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: process.env.SITE_URL ?? 'https://kh3dr0n.github.io',
+  site: process.env.SITE_URL ?? 'https://marwen.me',
   base: process.env.BASE_PATH ?? '/',
   trailingSlash: 'always',
   integrations: [sitemap()],
