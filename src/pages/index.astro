@@ -8,12 +8,8 @@ import { personJsonLd } from '../lib/seo';
 import { isPublished, sortByDateDesc, tutorialSlugOf } from '../lib/content';
 
 const posts = sortByDateDesc((await getCollection('blog')).filter(isPublished)).slice(0, 5);
-const chapters = await getCollection('chapters');
 const tutorials = (await getCollection('tutorials'))
-  .map((t) => {
-    const slug = tutorialSlugOf(t.id);
-    return { slug, title: t.data.title, count: chapters.filter((c) => tutorialSlugOf(c.id) === slug).length };
-  })
+  .map((t) => ({ slug: tutorialSlugOf(t.id), title: t.data.title }))
   .sort((a, b) => a.title.localeCompare(b.title));
 const tags = [...new Set(posts.flatMap((p) => p.data.tags.map((t) => t.toLowerCase())))].sort();
 
@@ -56,7 +52,6 @@ const jsonLd = personJsonLd(Astro.site?.href);
         tutorials.map((t) => (
           <li>
             <a href={url(`/tutorials/${t.slug}/`)}><span class="marker" aria-hidden="true">▸ </span>{t.title}</a>
-            <span class="meta"> — {t.count} {t.count === 1 ? 'chapter' : 'chapters'}</span>
           </li>
         ))
       }
@@ -155,8 +150,7 @@ const jsonLd = personJsonLd(Astro.site?.href);
   .tutorials a {
     text-decoration: none;
   }
-  .marker,
-  .meta {
+  .marker {
     color: var(--muted);
   }
   .hero {
