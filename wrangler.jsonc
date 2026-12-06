@@ -1,0 +1,10 @@
+{
+  // Static Astro site served by Cloudflare Workers (static assets only, no Worker code).
+  // "name" must match the Worker's name in the Cloudflare dashboard.
+  "name": "marwen-me",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}
