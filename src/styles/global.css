@@ -107,6 +107,14 @@ h2.ascii-heading,
   font-size: 1.05rem;
   line-height: 1.7;
 }
+/* Embedded slides and videos keep a 16:9 frame at any width */
+.prose iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+}
 /* Wide tables scroll sideways instead of widening the page on phones */
 .prose table {
   display: block;
